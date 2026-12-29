@@ -129,6 +129,11 @@ Current and planned capabilities include:
 
 The frontend is built with **React and TypeScript**, with **FastAPI** providing the application API and serving the production frontend.
 
+### Additional dashboards
+
+- [pitblu-simple](https://github.com/pitblu-project/pitblu-simple) for four live probe readings, probe assignments and temperature graphs.
+- [pitblu-christmas](https://github.com/pitblu-project/pitblu-Christmas) for festive turkey monitoring with a 3D dashboard.
+
 ## How it fits together
 
 ```text id="dn58zk"
