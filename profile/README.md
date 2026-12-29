@@ -18,7 +18,7 @@ pitblu isn't a fork of those projects and doesn't copy their implementations. Th
 
 Without that work, pitblu would have been a much harder project to start. **Thank you.**
 
-The entirety of pitblu has been built using me + ChatGPT/Codex and is moving to a local development harness.
+The entirety of pitblu has been built using me + ChatGPT/Codex.
 
 ## High Level Overview
 
